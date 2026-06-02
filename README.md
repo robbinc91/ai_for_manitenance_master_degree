@@ -26,6 +26,53 @@ Each folder contains the same 6 files, translated.
 
 Master's students with varied backgrounds. The material focuses on concepts and intuition rather than heavy mathematics.
 
-## Format
+## Building PDFs
 
-Markdown (`.md`). Read directly, convert to PDF, or render with any static-site generator.
+Requires the [md-to-pdf](https://www.npmjs.com/package/md-to-pdf) CLI (`npm install -g md-to-pdf`).
+
+### Single chapter
+
+```bash
+md-to-pdf generate en/chapter1-ai-fundamentals.md -o chapter1.pdf
+```
+
+### Full workbook (merged)
+
+Merge all chapters in order into a single PDF with a cover page:
+
+```bash
+# English
+md-to-pdf merge \
+  en/introduction.md \
+  en/chapter1-ai-fundamentals.md \
+  en/chapter2-predictive-maintenance.md \
+  en/chapter3-ai-in-maintenance-operations.md \
+  en/chapter4-emerging-trends.md \
+  en/chapter5-exercises.md \
+  -o workbook-en.pdf \
+  --cover \
+  --title "AI and Maintenance — Course Workbook" \
+  --size A4
+
+# Spanish
+md-to-pdf merge \
+  es/introduction.md \
+  es/chapter1-ai-fundamentals.md \
+  es/chapter2-predictive-maintenance.md \
+  es/chapter3-ai-in-maintenance-operations.md \
+  es/chapter4-emerging-trends.md \
+  es/chapter5-exercises.md \
+  -o workbook-es.pdf \
+  --cover \
+  --title "IA y Mantenimiento — Cuaderno de Trabajo" \
+  --size A4
+```
+
+### Available templates
+
+List templates with `md-to-pdf list-templates`. Apply one with `--template <id>`, for example:
+
+```bash
+md-to-pdf merge en/introduction.md en/chapter1-ai-fundamentals.md \
+  -o sample.pdf --template moderna-minimalista
+```
