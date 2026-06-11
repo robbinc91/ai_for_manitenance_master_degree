@@ -8,8 +8,8 @@ Una introducción sobre cómo la inteligencia artificial está transformando la 
 
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="intro">
+<div class="content"><span class="section-marker">Introduccion</span>
 
 ## Objetivos del Curso
 
@@ -24,8 +24,8 @@ Al finalizar este curso podrá:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="intro">
+<div class="content"><span class="section-marker">Introduccion</span>
 
 ## Puntos Clave
 
@@ -38,8 +38,8 @@ Al finalizar este curso podrá:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## ¿Qué es la IA?
 
@@ -53,8 +53,8 @@ Al finalizar este curso podrá:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## Cronología de la IA
 
@@ -71,8 +71,8 @@ Al finalizar este curso podrá:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## IA / ML / DL — Categorías Anidadas
 
@@ -93,8 +93,8 @@ Inteligencia Artificial
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## Tipos de Aprendizaje Automático
 
@@ -113,8 +113,8 @@ Inteligencia Artificial
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## Redes Neuronales
 
@@ -132,8 +132,8 @@ Entrada → [Capa Oculta 1] → [Capa Oculta 2] → Salida
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## Arquitecturas Especializadas
 
@@ -147,8 +147,8 @@ Entrada → [Capa Oculta 1] → [Capa Oculta 2] → Salida
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## NLP y Visión por Computador
 
@@ -167,8 +167,8 @@ Permite a los ordenadores interpretar imágenes y vídeo:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Capitulo 1 - Fundamentos de IA</span>
 
 ## Consideraciones Éticas
 
@@ -184,8 +184,8 @@ Permite a los ordenadores interpretar imágenes y vídeo:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## El Espectro de Mantenimiento
 
@@ -201,8 +201,8 @@ Permite a los ordenadores interpretar imágenes y vídeo:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Cómo va Más Allá el Mantenimiento Predictivo
 
@@ -224,8 +224,8 @@ Monitorizar vibración; alertar cuando > 4.5 mm/s RMS.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Sensores y Datos del IoT
 
@@ -245,8 +245,8 @@ Monitorizar vibración; alertar cuando > 4.5 mm/s RMS.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Ingeniería de Características
 
@@ -266,8 +266,8 @@ Transformar datos crudos de sensores en entradas significativas para el modelo:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Vida Útil Restante (RUL)
 
@@ -289,8 +289,8 @@ Tiempo → |---- normal ----|-- degradación --|-- RUL --| X (falla)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Enfoques de Modelado de RUL
 
@@ -303,8 +303,8 @@ Tiempo → |---- normal ----|-- degradación --|-- RUL --| X (falla)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Capitulo 2 - Mantenimiento Predictivo</span>
 
 ## Estudios de Caso
 
@@ -323,8 +323,8 @@ Tiempo → |---- normal ----|-- degradación --|-- RUL --| X (falla)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Capitulo 3 - IA en Operaciones</span>
 
 ## Diagnóstico de Fallas
 
@@ -350,8 +350,8 @@ Identifica **qué** está mal (vs. predicción que responde **cuándo**).
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Capitulo 3 - IA en Operaciones</span>
 
 ## Detección de Anomalías
 
@@ -370,8 +370,8 @@ Marca **cualquier** comportamiento inusual — incluyendo modos de falla no vist
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Capitulo 3 - IA en Operaciones</span>
 
 ## Análisis de Causa Raíz
 
@@ -385,8 +385,8 @@ La IA complementa los métodos tradicionales (5 Por Qués, Diagramas de Ishikawa
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Capitulo 3 - IA en Operaciones</span>
 
 ## Optimización de la Programación de Mantenimiento
 
@@ -403,8 +403,8 @@ Un problema complejo con restricciones: disponibilidad del activo, equipos, repu
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Capitulo 3 - IA en Operaciones</span>
 
 ## Gemelos Digitales
 
@@ -430,8 +430,8 @@ Activo Físico ←── datos de sensores ──→ Gemelo Digital
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Capitulo 4 - Tendencias Emergentes</span>
 
 ## Tendencia Emergente: IA Explicable (XAI)
 
@@ -450,8 +450,8 @@ Modelos complejos = más precisos pero más difíciles de explicar. Usar método
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Capitulo 4 - Tendencias Emergentes</span>
 
 ## Tendencia Emergente: Aprendizaje por Transferencia
 
@@ -475,8 +475,8 @@ p. ej., 100 motores           afinar            p. ej., 3 motores nuevos
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Capitulo 4 - Tendencias Emergentes</span>
 
 ## Tendencia Emergente: Edge AI
 
@@ -497,8 +497,8 @@ Ejecutar modelos de IA **en los dispositivos** en lugar de enviar todos los dato
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Capitulo 4 - Tendencias Emergentes</span>
 
 ## Tendencia Emergente: IA Generativa
 
@@ -517,8 +517,8 @@ Modelos de lenguaje grandes para documentación de mantenimiento:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Capitulo 4 - Tendencias Emergentes</span>
 
 ## Tendencia Emergente: Robots Autónomos
 
@@ -538,8 +538,8 @@ Modelos de lenguaje grandes para documentación de mantenimiento:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Capitulo 5 - Ejercicios</span>
 
 ## Resumen de Ejercicios
 
@@ -556,8 +556,8 @@ Cinco ejercicios conceptuales conectan la teoría con la práctica:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Capitulo 5 - Ejercicios</span>
 
 ## Lista de Verificación de Autoevaluación
 
@@ -577,8 +577,8 @@ Al finalizar el curso, debería poder:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Capitulo 5 - Ejercicios</span>
 
 ## Resumen del Curso
 

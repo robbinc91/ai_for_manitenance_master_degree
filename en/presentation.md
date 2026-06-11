@@ -1,4 +1,4 @@
-<div class="slide title">
+<div class="slide title" data-section="title">
 
 # AI and Maintenance
 
@@ -8,8 +8,8 @@ An introduction to how artificial intelligence is transforming maintenance engin
 
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="intro">
+<div class="content"><span class="section-marker">Introduction</span>
 
 ## Course Objectives
 
@@ -24,8 +24,8 @@ After this course you will be able to:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="intro">
+<div class="content"><span class="section-marker">Introduction</span>
 
 ## Key Takeaways
 
@@ -38,8 +38,8 @@ After this course you will be able to:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## What Is AI?
 
@@ -53,8 +53,8 @@ After this course you will be able to:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## AI Timeline
 
@@ -71,8 +71,8 @@ After this course you will be able to:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## AI / ML / DL — Nested Categories
 
@@ -93,8 +93,8 @@ Artificial Intelligence
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## Types of Machine Learning
 
@@ -113,8 +113,8 @@ Artificial Intelligence
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## Neural Networks
 
@@ -132,8 +132,8 @@ Input → [Hidden Layer 1] → [Hidden Layer 2] → Output
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## Neural Network Architectures
 
@@ -147,8 +147,8 @@ Input → [Hidden Layer 1] → [Hidden Layer 2] → Output
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## NLP and Computer Vision
 
@@ -167,8 +167,8 @@ Enables computers to interpret images and video:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch1">
+<div class="content"><span class="section-marker">Chapter 1 - AI Fundamentals</span>
 
 ## Ethical Considerations
 
@@ -184,8 +184,8 @@ Enables computers to interpret images and video:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## The Maintenance Spectrum
 
@@ -201,8 +201,8 @@ Enables computers to interpret images and video:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## How Predictive Maintenance Goes Further
 
@@ -224,8 +224,8 @@ Monitor vibration; alert when > 4.5 mm/s RMS.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## Sensors and IoT Data
 
@@ -245,8 +245,8 @@ Monitor vibration; alert when > 4.5 mm/s RMS.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## Feature Engineering
 
@@ -266,8 +266,8 @@ Transforming raw sensor data into meaningful model inputs:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## Remaining Useful Life (RUL)
 
@@ -289,8 +289,8 @@ Time → |---- normal ----|-- degradation --|-- RUL --| X (failure)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## RUL Modelling Approaches
 
@@ -303,8 +303,8 @@ Time → |---- normal ----|-- degradation --|-- RUL --| X (failure)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch2">
+<div class="content"><span class="section-marker">Chapter 2 - Predictive Maintenance</span>
 
 ## Case Studies
 
@@ -323,8 +323,8 @@ Time → |---- normal ----|-- degradation --|-- RUL --| X (failure)
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Chapter 3 - AI in Operations</span>
 
 ## Fault Diagnosis
 
@@ -349,8 +349,8 @@ Identifies **what** is wrong (vs. prediction which answers **when**).
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Chapter 3 - AI in Operations</span>
 
 ## Anomaly Detection
 
@@ -369,8 +369,8 @@ Flags **any** unusual behaviour — including unseen failure modes.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Chapter 3 - AI in Operations</span>
 
 ## Root Cause Analysis
 
@@ -384,8 +384,8 @@ AI augments traditional methods (5 Whys, Fishbone Diagrams) by:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Chapter 3 - AI in Operations</span>
 
 ## Maintenance Scheduling Optimisation
 
@@ -402,8 +402,8 @@ A complex problem with constraints: asset availability, crews, spare parts, skil
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch3">
+<div class="content"><span class="section-marker">Chapter 3 - AI in Operations</span>
 
 ## Digital Twins
 
@@ -429,8 +429,8 @@ Physical Asset ←── sensor data ──→ Digital Twin
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Chapter 4 - Emerging Trends</span>
 
 ## Emerging Trend: Explainable AI (XAI)
 
@@ -449,8 +449,8 @@ Complex models = more accurate but harder to explain. Use XAI methods to explain
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Chapter 4 - Emerging Trends</span>
 
 ## Emerging Trend: Transfer Learning
 
@@ -474,8 +474,8 @@ e.g., 100 motors            fine-tune        e.g., 3 new motors
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Chapter 4 - Emerging Trends</span>
 
 ## Emerging Trend: Edge AI
 
@@ -496,8 +496,8 @@ Running AI models **on devices** instead of sending all data to the cloud.
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Chapter 4 - Emerging Trends</span>
 
 ## Emerging Trend: Generative AI
 
@@ -516,8 +516,8 @@ Large language models for maintenance documentation:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch4">
+<div class="content"><span class="section-marker">Chapter 4 - Emerging Trends</span>
 
 ## Emerging Trend: Autonomous Robots
 
@@ -537,8 +537,8 @@ Large language models for maintenance documentation:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Chapter 5 - Exercises</span>
 
 ## Exercises Overview
 
@@ -555,8 +555,8 @@ Five conceptual exercises connect theory to practice:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Chapter 5 - Exercises</span>
 
 ## Self-Assessment Checklist
 
@@ -576,8 +576,8 @@ After the course, you should be able to:
 </div>
 </div>
 
-<div class="slide">
-<div class="content">
+<div class="slide" data-section="ch5">
+<div class="content"><span class="section-marker">Chapter 5 - Exercises</span>
 
 ## Course Summary
 

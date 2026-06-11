@@ -503,3 +503,26 @@ body {
   text-decoration: none !important;
   border-bottom: 1px solid #93c5fd !important;
 }
+
+/* ═══════════════════════════════════════════
+   16. SECTION MARKERS (presenter reference)
+   ═══════════════════════════════════════════ */
+.slide .section-marker {
+  position: absolute !important;
+  top: 10mm !important;
+  right: 14mm !important;
+  font-size: 0.65rem !important;
+  font-weight: 600 !important;
+  color: #94a3b8 !important;
+  font-family: 'Inter', sans-serif !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+/* Hide marker on title and end slides */
+.slide.title .section-marker,
+.slide.end .section-marker {
+  display: none !important;
+}
