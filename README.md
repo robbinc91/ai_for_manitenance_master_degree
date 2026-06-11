@@ -76,3 +76,32 @@ List templates with `md-to-pdf list-templates`. Apply one with `--template <id>`
 md-to-pdf merge en/introduction.md en/chapter1-ai-fundamentals.md \
   -o sample.pdf --template moderna-minimalista
 ```
+
+### Presentation PDFs
+
+The presentation slides are in `en/presentation.md` and `es/presentation.md`, styled with `presentation.css` (A4 landscape).
+
+```bash
+# English presentation
+md-to-pdf en/presentation.md \
+  --stylesheet presentation.css \
+  --launch-options '{ "args": ["--no-sandbox", "--disable-setuid-sandbox"] }' \
+  --pdf-options '{ "path": "en/presentation.pdf", "format": "A4", "landscape": true, "printBackground": true }' \
+  --page-media-type screen
+
+# Spanish presentation
+md-to-pdf es/presentation.md \
+  --stylesheet presentation.css \
+  --launch-options '{ "args": ["--no-sandbox", "--disable-setuid-sandbox"] }' \
+  --pdf-options '{ "path": "es/presentation.pdf", "format": "A4", "landscape": true, "printBackground": true }' \
+  --page-media-type screen
+```
+
+**Flags explained:**
+
+| Flag | Purpose |
+|------|---------|
+| `--stylesheet presentation.css` | Applies the slide layout, colors, and typography |
+| `--launch-options '... --no-sandbox ...'` | Required on Ubuntu 23.10+ where AppArmor blocks Chrome's sandbox |
+| `--pdf-options '... printBackground: true ...'` | Ensures background colors and gradients render |
+| `--page-media-type screen` | Uses screen media queries so styled backgrounds appear |
